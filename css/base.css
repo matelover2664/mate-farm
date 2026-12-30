@@ -1,0 +1,38 @@
+@font-face {
+  font-family: "Pretendard Variable";
+  src: url("../assets/fonts/PretendardVariable.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+}
+* { box-sizing: border-box; }
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: calc(var(--header-height) + 20px);
+}
+body {
+  margin: 0;
+  background: var(--ivory);
+  color: var(--forest);
+  font: 400 var(--body-size)/1.7 var(--font);
+  letter-spacing: -.025em;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+h1, h2, h3, p, ul, figure, dl, dd { margin: 0; }
+h1, h2, h3 { font-weight: 700; line-height: 1.29; letter-spacing: -.045em; }
+h2 { font-size: var(--heading-size); }
+h3 { font-size: var(--product-size); }
+img { display: block; max-width: 100%; }
+a { text-decoration: none; color: inherit; }
+ul { padding: 0; list-style: none; }
+summary { list-style: none; cursor: pointer; }
+summary::-webkit-details-marker { display: none; }
+:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+.wrap { width: min(var(--width), 100% - 2 * var(--edge)); margin-inline: auto; }
+.skip { position: fixed; top: -10rem; left: 8px; padding: 12px; background: var(--ivory); z-index: 30; }
+.skip:focus { top: 8px; }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { transition-duration: 0s !important; }
+}

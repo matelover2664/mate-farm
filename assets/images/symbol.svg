@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 40 40" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="쉬잔드림">
+<g transform="translate(0 0)">
+<path d="M20 13Q22 3 36 4Q32 15 20 13Z" fill="#173E2B"/>
+<path d="M19 13Q9 14 4 3Q16 1 19 13Z" fill="#173E2B"/>
+<ellipse cx="12.4" cy="19.7" rx="5.85" ry="5.85" fill="#173E2B"/>
+<ellipse cx="25.9" cy="19.7" rx="5.85" ry="5.85" fill="#173E2B"/>
+<ellipse cx="19.1" cy="30.4" rx="5.85" ry="5.85" fill="#D9B8C0"/>
+</g>
+</svg>

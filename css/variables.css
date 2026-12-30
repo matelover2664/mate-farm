@@ -1,0 +1,43 @@
+/* 첫 수정은 여기서 시작하세요. 로고와 실사 사진은 원본 색상을 사용합니다. */
+:root {
+  --ivory: #FCFAF7;
+  --sage: #DCE5CC;
+  --forest: #173E2B;
+  --font: "Pretendard Variable", Pretendard, sans-serif;
+
+  --hero-size: clamp(40px, 4.45vw, 64px);
+  --heading-size: clamp(32px, 2.8vw, 40px);
+  --product-size: 22px;
+  --body-size: 18px;
+
+  --width: 1200px;
+  --edge: 5vw;
+  --gap: 24px;
+  --section-space: 120px;
+  --radius: 16px;
+  --header-height: 84px;
+  --button-height: 56px;
+}
+@media (max-width: 1080px) {
+  :root {
+    --edge: 40px;
+    --gap: 20px;
+    --section-space: 88px;
+    --header-height: 74px;
+    --button-height: 52px;
+  }
+}
+@media (max-width: 759px) {
+  :root {
+    --edge: 20px;
+    --gap: 16px;
+    --section-space: 72px;
+    --radius: 12px;
+    --header-height: 66px;
+    --button-height: 48px;
+    --hero-size: clamp(30px, 9.3vw, 36px);
+    --heading-size: clamp(24px, 7.2vw, 28px);
+    --product-size: 18px;
+    --body-size: 16px;
+  }
+}

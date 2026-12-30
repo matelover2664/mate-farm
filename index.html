@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>쉬잔드림 | 문경 오미자, 메이트팜</title>
+  <meta name="description" content="문경에서 시작된 메이트팜 쉬잔드림. 오미자청 500ml와 3L, 선물세트, 오미자 젤리를 만나보세요.">
+  <link rel="icon" href="assets/images/symbol.svg">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body id="top">
+  <a class="skip" href="#main">본문 바로가기</a>
+
+  <!-- 01. 상단 메뉴. 모바일은 기본 HTML 펼침 메뉴입니다. -->
+  <header class="masthead">
+    <nav class="masthead__nav wrap" aria-label="주요 메뉴">
+      <a class="masthead__logo" href="#top"><img src="assets/images/matefarm.webp" width="160" height="57" alt="메이트팜 홈"></a>
+      <ul class="masthead__links">
+        <li><a href="#products">제품 소개</a></li>
+        <li><a href="#brand">브랜드 이야기</a></li>
+        <li><a href="#faq">고객센터</a></li>
+      </ul>
+      <!-- 공식 판매처 URL이 있으면 아래 href 값을 바꾸세요. -->
+      <a class="masthead__buy" href="#buy">구매 안내</a>
+      <details class="menu">
+        <summary class="menu__toggle" aria-label="전체 메뉴"></summary>
+        <nav class="menu__drawer" aria-label="모바일 메뉴">
+          <a href="#products">제품 소개</a>
+          <a href="#brand">브랜드 이야기</a>
+          <a href="#faq">고객센터</a>
+          <a href="#buy">구매 안내</a>
+        </nav>
+      </details>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- 02. 숫자를 선택하면 CSS로 배너가 바뀝니다. 사진의 오른쪽 제품 부분만 사용합니다. -->
+    <section class="hero" aria-label="쉬잔드림 대표 제품">
+      <input class="hero__radio" type="radio" id="spring" name="banner" checked aria-label="첫 번째 배너, 오미자 한 잔">
+      <input class="hero__radio" type="radio" id="sun" name="banner" aria-label="두 번째 배너, 오미자청 선물세트">
+      <article class="hero__slide hero__slide--sage">
+        <img class="hero__photo" src="assets/images/sage.webp" alt="쉬잔드림 오미자청과 얼음을 띄운 오미자 한 잔" fetchpriority="high">
+        <header class="hero__copy wrap">
+          <p class="eyebrow">Mungyeong Omija</p>
+          <h1 class="hero__title">오미자 한 잔,<br>잠시 쉬어가는 시간</h1>
+          <p class="hero__text">문경에서 자란 오미자를 쉬잔드림에 담았습니다.</p>
+          <a class="button" href="#products">제품 둘러보기</a>
+        </header>
+      </article>
+      <article class="hero__slide hero__slide--warm">
+        <img class="hero__photo" src="assets/images/warm.webp" alt="햇살 아래 오미자청 한 병과 선물 상자">
+        <header class="hero__copy wrap">
+          <p class="eyebrow">Omija Gift</p>
+          <h2 class="hero__title">고마운 마음을<br>오미자에 담아</h2>
+          <p class="hero__text">소중한 분께 문경 오미자의 맛을 전해 보세요.</p>
+          <a class="button" href="#gift">선물세트 보기</a>
+        </header>
+      </article>
+      <nav class="hero__controls wrap" aria-label="배너 선택">
+        <label class="hero__switch" for="spring">01</label>
+        <label class="hero__switch" for="sun">02</label>
+      </nav>
+    </section>
+
+    <!-- 03. 상품을 추가하려면 article 하나를 복사한 뒤 id와 사진 경로를 바꾸세요. -->
+    <section class="collection wrap" id="products" aria-labelledby="products-heading">
+      <header class="collection__head">
+        <p class="eyebrow">Our collection</p>
+        <h2 id="products-heading">오늘의 취향에 맞는 오미자</h2>
+      </header>
+      <section class="collection__grid" aria-label="제품 목록" tabindex="0">
+        <article class="product-card product-card--omija" id="omija">
+          <figure class="product-card__visual">
+            <img class="product-card__image" src="assets/images/omija.webp" alt="오미자청 한 병과 흰색 포장 상자">
+            <figcaption class="product-card__caption">
+              <h3>오미자청 500ml</h3>
+              <p>한 잔씩 가볍게 즐기는 오미자청</p>
+            </figcaption>
+          </figure>
+          <details class="product-card__details">
+            <summary class="product-card__toggle">상세 보기</summary>
+            <p>물이나 탄산수에 조금씩 섞어 보세요. 얼음을 더하면 시원한 오미자 에이드로 즐길 수 있어요.</p>
+            <a class="text-link" href="#buy">구매 안내</a>
+          </details>
+        </article>
+        <article class="product-card product-card--set" id="gift">
+          <figure class="product-card__visual">
+            <img class="product-card__image" src="assets/images/set.webp" alt="오미자청 두 병과 소포장 제품을 담은 분홍색 선물세트">
+            <figcaption class="product-card__caption">
+              <h3>오미자청 500ml 세트</h3>
+              <p>고마운 분께 전하는 문경의 맛</p>
+            </figcaption>
+          </figure>
+          <details class="product-card__details">
+            <summary class="product-card__toggle">상세 보기</summary>
+            <p>오미자청 500ml 두 병과 개별 포장 제품을 함께 담았습니다. 선물하기 전 필요한 수량과 배송 일정을 확인해 주세요.</p>
+            <a class="text-link" href="#buy">구매 안내</a>
+          </details>
+        </article>
+        <article class="product-card product-card--jelly" id="jelly">
+          <figure class="product-card__visual">
+            <img class="product-card__image" src="assets/images/jelly.webp" alt="개별 포장된 오미자 젤리와 붉은 선물 상자">
+            <figcaption class="product-card__caption">
+              <h3>오미자 젤리</h3>
+              <p>한 포씩 꺼내 먹는 새콤한 간식</p>
+            </figcaption>
+          </figure>
+          <details class="product-card__details">
+            <summary class="product-card__toggle">상세 보기</summary>
+            <p>오미자의 새콤한 맛을 담은 스틱형 젤리입니다. 가방에 한 포씩 챙겨 외출할 때도 간편하게 즐겨 보세요.</p>
+            <a class="text-link" href="#buy">구매 안내</a>
+          </details>
+        </article>
+        <article class="product-card product-card--family" id="family">
+          <figure class="product-card__visual">
+            <img class="product-card__image" src="assets/images/family.webp" alt="쉬잔드림 3리터 오미자청 포장">
+            <figcaption class="product-card__caption">
+              <h3>오미자청 3L</h3>
+              <p>온 가족이 나누는 넉넉한 한 상자</p>
+            </figcaption>
+          </figure>
+          <details class="product-card__details">
+            <summary class="product-card__toggle">상세 보기</summary>
+            <p>여럿이 함께 나눠 마시거나 오미자청을 자주 즐기는 분을 위한 대용량 제품입니다.</p>
+            <a class="text-link" href="#buy">구매 안내</a>
+          </details>
+        </article>
+      </section>
+    </section>
+
+    <!-- 04. 브랜드 이야기 -->
+    <section class="story wrap" id="brand" aria-labelledby="story-heading">
+      <figure class="story__photo">
+        <img src="assets/images/warm.webp" alt="오미자 열매와 햇살이 비치는 쉬잔드림 오미자청" loading="lazy">
+      </figure>
+      <header class="story__copy">
+        <p class="eyebrow">Our story</p>
+        <h2 id="story-heading">문경에서 시작된<br>쉬잔드림의 이야기</h2>
+        <p>경상북도 문경에서 농업회사법인 메이트팜은 오미자청과 오미자 젤리를 만듭니다.</p>
+        <p>더운 날에는 얼음과 탄산수를 더해 시원한 한 잔으로, 바쁜 날에는 가방 속 젤리 한 포로. 일상에서 오미자를 즐기는 방법을 제안합니다.</p>
+      </header>
+    </section>
+
+    <!-- 05. 브랜드 지표. 표시할 숫자는 dd 안에서 수정합니다. -->
+    <section class="facts" aria-label="메이트팜 주요 지표">
+      <dl class="facts__list wrap">
+        <dt>Since</dt><dd>2020</dd>
+        <dt>이용자 수</dt><dd>10,960+</dd>
+        <dt>등록 특허</dt><dd>2건</dd>
+      </dl>
+    </section>
+
+    <!-- 06. FAQ와 구매 안내 -->
+    <section class="support wrap" id="faq" aria-labelledby="faq-heading">
+      <header class="support__head">
+        <p class="eyebrow">FAQ</p>
+        <h2 id="faq-heading">자주 묻는 질문</h2>
+      </header>
+      <section class="support__list" aria-label="질문과 답변">
+        <details class="question">
+          <summary>오미자청은 어떻게 마시나요?</summary>
+          <p>물이나 탄산수에 오미자청을 조금씩 넣어 취향에 맞게 농도를 맞춰 보세요.</p>
+        </details>
+        <details class="question">
+          <summary>제품은 어떻게 보관하나요?</summary>
+          <p>제품별로 보관 조건이 다릅니다. 포장에 적힌 개봉 전후 보관 방법과 소비기한을 확인해 주세요.</p>
+        </details>
+        <details class="question">
+          <summary>배송은 얼마나 걸리나요?</summary>
+          <p>배송 일정은 주문 시점과 지역에 따라 달라집니다. 구매처의 배송 안내에서 출고 예정일을 확인해 주세요.</p>
+        </details>
+        <details class="question">
+          <summary>선물용으로 어떤 구성이 있나요?</summary>
+          <p>오미자청 두 병과 개별 포장 제품을 담은 <a class="text-link" href="#gift">500ml 선물세트</a>가 있습니다.</p>
+        </details>
+        <details class="question">
+          <summary>대량 주문 시 무엇을 확인해야 하나요?</summary>
+          <p>제품명, 수량, 희망 수령일과 배송지 수를 정한 뒤 구매처에 재고와 배송 가능 여부를 문의해 주세요.</p>
+        </details>
+        <article class="purchase" id="buy">
+          <h3>구매 안내</h3>
+          <p>한 병씩 드시려면 500ml, 여러 사람이 함께 드시려면 3L를 추천합니다. 가격과 재고는 구매처에서 확인해 주세요.</p>
+          <!-- 공식 주소가 확정되면 아래 줄의 주석을 해제하고 URL을 교체하세요. -->
+          <!-- <a class="button" href="공식몰주소">공식몰에서 구매하기</a> -->
+        </article>
+      </section>
+    </section>
+  </main>
+
+  <!-- 07. 회사 정보 -->
+  <footer class="footer">
+    <section class="footer__info wrap" aria-label="메이트팜 연락처">
+      <h2>농업회사법인 메이트팜(주)</h2>
+      <address>경상북도 문경시</address>
+      <!-- 전화와 이메일이 확정되면 이곳에 tel: 및 mailto: 링크를 추가하세요. -->
+      <small>© MATEFARM. All rights reserved.</small>
+      <a class="footer__top" href="#top">맨 위로</a>
+    </section>
+  </footer>
+</body>
+</html>
